@@ -52,6 +52,10 @@ This automatically installs:
 ### Step 2 — Run
 ```bash
 bash run.sh
+
+bash keepalive-247.sh stop 2>/dev/null; pkill -f "uvicorn backend.main" 2>/dev/null; sleep 2
+bash keepalive-247.sh
+
 ```
 
 ### Step 3 — Open Browser
