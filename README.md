@@ -32,8 +32,8 @@ A single HTML file + a Python backend + local AI (Ollama). Starts with a single 
 
 ### Clone the Repository
 ```bash
-git clone https://github.com/amitaryan9661/AA-VAPT-GITHUB.git
-cd AA-VAPT-GITHUB
+git clone https://github.com/amitaryan9661/AA-VAPT-GITHUB-.git
+cd AA-VAPT-GITHUB-
 ```
 
 ## Quick Start (3 Steps)
@@ -62,7 +62,7 @@ http://localhost:8181/nessus-analyzer.html
 
 **For WSL users:**
 ```bash
-cd /mnt/c/Users/<YourName>/Downloads/AA-VAPT-GITHUB
+cd /mnt/c/Users/<YourName>/Downloads/AA-VAPT-GITHUB-
 bash run.sh
 ```
 
