@@ -1,5 +1,9 @@
 # AA-VAPT Nessus Analyzer — Complete Documentation
 
+
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](backend/requirements.txt) [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688.svg)](backend/) [![Docker](https://img.shields.io/badge/Docker-Supported-2496ED.svg)](docker-compose.yml)
+
 > **Version:** AA-AGENT-V3
 > **Type:** Single-file browser-based VAPT toolkit
 > **Author:** Amit Aryan
@@ -391,7 +395,7 @@ This tool is intended **exclusively for authorized penetration testing and secur
 ## Quick Reference
 
 ```
-CLONE    →  git clone https://github.com/amitaryan9661/AA-VAPT-GITHUB.git
+CLONE    →  git clone https://github.com/amitaryan9661/AA-VAPT-GITHUB-.git
 INSTALL  →  bash install.sh
 RUN      →  bash run.sh
 NO AI    →  bash run.sh --no-ai
@@ -411,6 +415,14 @@ TABS:
   CVSS Calc       — score calculator
   Settings        — theme, preferences
 ```
+
+---
+
+## Contributing & License
+
+- **License:** Released under the [MIT License](LICENSE).
+- **Contributing:** Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup, tests, and pull request guidelines.
+- **Responsible Use:** Strictly for authorized security assessments — see [DISCLAIMER.md](DISCLAIMER.md).
 
 ---
 
